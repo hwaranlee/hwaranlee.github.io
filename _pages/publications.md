@@ -25,12 +25,23 @@ nav_order: 2
 **J**: Journal, **C**: Conference, **W**: Workshop, **A**: Arxiv Preprint, **T**: Tech Report, **D**: Dissertation, **P**: Patent \\ \* indicates equal contribution among authors \\
 † indicates co-corresponding authors
 
-### 2026
-###### **[A1] [Instruction Quality Matters: Refining Instructions for Effective Preference Learning](https://arxiv.org/abs/2608.26779)**
+### 2027
+###### **[A1] [Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment Preference Learning](https://arxiv.org/abs/2612.26688)**
+
+- [Juseong Lee](), [Woongvi Park](), *Hwaran Lee*
+- **Arxiv**, _2027_
+
+###### **[C32] [Instruction Quality Matters: Refining Instructions for Effective Preference Learning](https://arxiv.org/abs/2612.10749)**
+
+- [Jaehyun Kim](), [Joonsuk Park](), **Hwaran Lee**
+- **ICLR**, _2027_
+
+###### **[C31] [Instruction Quality Matters: Refining Instructions for Effective Preference Learning](https://arxiv.org/abs/2608.26779)**
 
 - [Seohyeong Lee](), **Hwaran Lee†**, [Buru Chang]()†
-- **Arxiv**, _2026_
+- **EACL Findings**, _2027_
 
+### 2026
 ###### **[C30] [Alignment Data Map for Efficient Preference Data Selection and Diagnosis](https://arxiv.org/abs/2505.23114)**
 
 - [Seohyeong Lee]()\*, [Eunwon Kim]()\*, **Hwaran Lee†**, [Buru Chang]()†
