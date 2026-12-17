@@ -35,6 +35,7 @@ nav_order: 1
 <div markdown="1">
 
 ### External Activities
+
 - 2023-2024 A committee member of the 2nd Forum on Artificial Intelligence Ethics and Policy, organized by the Ministry of Science and ICT, South Korea (과기정통부 AI윤리포럼 기술분과 위원)
 - 2026-2028 AI Government Technical Advisory Committee South Korea (행정안전부 인공지능정부 기술자문단)
 

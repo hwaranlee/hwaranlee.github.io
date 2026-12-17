@@ -26,37 +26,39 @@ nav_order: 2
 † indicates co-corresponding authors
 
 ### 2027
+
 ###### **[A1] [Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment Preference Learning](https://arxiv.org/abs/2612.26688)**
 
-- [Juseong Lee](), [Woongvi Park](), *Hwaran Lee*
+- [Juseong Lee](<>), [Woongvi Park](<>), _Hwaran Lee_
 - **Arxiv**, _2027_
 
-###### **[C32] [Instruction Quality Matters: Refining Instructions for Effective Preference Learning](https://arxiv.org/abs/2612.10749)**
+###### **[C32] [When There Is No Single Right Answer: Do Sycophantic Judgment Changes Persist?](https://arxiv.org/abs/2612.10749)**
 
-- [Jaehyun Kim](), [Joonsuk Park](), **Hwaran Lee**
+- [Jaehyun Kim](<>), [Joonsuk Park](<>), **Hwaran Lee**
 - **ICLR**, _2027_
 
 ###### **[C31] [Instruction Quality Matters: Refining Instructions for Effective Preference Learning](https://arxiv.org/abs/2608.26779)**
 
-- [Seohyeong Lee](), **Hwaran Lee†**, [Buru Chang]()†
+- [Seohyeong Lee](<>), **Hwaran Lee†**, [Buru Chang](<>)†
 - **EACL Findings**, _2027_
 
 ### 2026
+
 ###### **[C30] [Alignment Data Map for Efficient Preference Data Selection and Diagnosis](https://arxiv.org/abs/2505.23114)**
 
-- [Seohyeong Lee]()\*, [Eunwon Kim]()\*, **Hwaran Lee†**, [Buru Chang]()†
+- [Seohyeong Lee](<>)\*, [Eunwon Kim](<>)\*, **Hwaran Lee†**, [Buru Chang](<>)†
 - **ACL Findings**, _2026_
 
 ###### **[C29] [BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models](https://arxiv.org/abs/2510.11178)**
 
-- [Bryan Chen Zhengyu Tan](), [Zheng Weihua](), [Zhengyuan Liu](), [Nancy F. Chen](), **Hwaran Lee**, [Kenny Tsu Wei Choo](), [Roy Ka-Wei Lee]
+- [Bryan Chen Zhengyu Tan](<>), [Zheng Weihua](<>), [Zhengyuan Liu](<>), [Nancy F. Chen](<>), **Hwaran Lee**, [Kenny Tsu Wei Choo](<>), [Roy Ka-Wei Lee]
 - **EACL**, _2026_
 
 ### 2025
 
 ###### **[C28] [Drift: Decoding-time Personalized Alignments with Implicit User Preferences](https://arxiv.org/abs/2502.14289)**
 
-- [Minbeom Kim], [Kang-il Lee], [Seongho Joo](), **Hwaran Lee**, [Thibaut Thonet], [Kyomin Jung]
+- [Minbeom Kim], [Kang-il Lee], [Seongho Joo](<>), **Hwaran Lee**, [Thibaut Thonet], [Kyomin Jung]
 - _[Bi-Align Workshop](https://bialign-workshop.github.io/#/) @ ICLR 2025_ (non-archival)
 - **EMNLP Findings**, _2025_
 
