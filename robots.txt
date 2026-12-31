@@ -1,7 +1,0 @@
----
-permalink: /robots.txt
----
-User-agent: *
-Allow: /_pages/*
-
-Sitemap: https://hwaranlee.github.io/sitemap.xml

@@ -1,0 +1,38 @@
+# 논문 태그. key는 publications.yml의 topics와 연결됩니다.
+# intro가 있는 항목만 소개글의 연구 주제 목록에 나옵니다.
+- key: benchmarks
+  name: Evaluation and benchmarks
+  short: Evaluation
+  color: "#2f7d32"
+  intro: safety datasets, benchmarks, and evaluation metrics.
+- key: security
+  name: Safety and security
+  short: Safety
+  color: "#c8374a"
+  intro: adversarial attacks, red-teaming, bias, and privacy leakage.
+- key: alignment
+  name: Alignment
+  short: Alignment
+  color: "#4a5bd0"
+  intro: preference data and learning methods that bring models closer to human values.
+- key: control
+  name: Controllable generation
+  short: Control
+  color: "#e08a1e"
+  intro: decoding methods that keep model output within given constraints.
+- key: culture
+  name: Multilingual and culture
+  short: Culture
+  color: "#2a9d9a"
+- key: knowledge
+  name: Knowledge and uncertainty
+  short: Knowledge
+  color: "#8a4fb5"
+- key: dialogue
+  name: Dialogue and language
+  short: Dialogue
+  color: "#d873a6"
+- key: perception
+  name: Speech and vision
+  short: Speech and vision
+  color: "#7a7f92"

@@ -1,0 +1,100 @@
+# 새 소식은 맨 위에 추가하세요. 최근 5개만 바로 보이고 나머지는 접힙니다.
+
+- date: '2026-08-26'
+  text: Awarded a Core Research Grant (Strategic) as PI, funded by the Ministry of Science and ICT (MSIT) through the National Research Foundation of Korea (NRF).
+
+- date: '2026-07-06'
+  text: Gave a talk at Seoul Alignment Workshop 2026 and served as a panelist and mentor at WiML Symposium @ ICML 2026.
+
+- date: '2026-04-07'
+  text: '[Alignment Data Map](https://arxiv.org/abs/2505.23114) is accepted at ACL Findings 2026.'
+
+- date: '2026-01-02'
+  text: '[BLEnD-Vis](https://arxiv.org/abs/2510.11178) is accepted at EACL 2026.'
+
+- date: '2025-08-21'
+  text: '[Drift](https://arxiv.org/abs/2502.14289) is accepted at EMNLP Findings 2025.'
+
+- date: '2025-08-15'
+  text: 'Granted two projects as Co-PI: Generative AI Leading Talent Cultivation Project (생성AI 선도인재양성사업) led by NC AI and Proprietary AI Foundation Model Development (독자 AI 파운데이션 모델 프로젝트) led by Upstage, both funded by the Ministry of Science and ICT (MSIT).'
+
+- date: '2025-05-23'
+  text: Organizing [MELT Workshop](https://melt-workshop.github.io) at COLM 2025.
+
+- date: '2025-04-25'
+  text: Two papers [CSRT](https://arxiv.org/abs/2406.15481) (_main_) and [CSCL](https://arxiv.org/abs/2411.02460) (_findings_) are accepted at ACL 2025.
+
+- date: '2025-04-25'
+  text: Invited talk "Evaluation with socio-cultural awareness and multilingual LLMs" at [SUTD AI Day](https://sutdaiday.github.io/sutdaiday25) in Singapore.
+
+- date: '2025-04-01'
+  text: '[CSRT](https://arxiv.org/abs/2406.15481) and [CSCL](https://arxiv.org/abs/2411.02460) papers will be presented at _[Computational Approaches to Linguistic Code-Switching Workshop](https://code-switching.github.io/2025) @ NAACL 2025_'
+
+- date: '2025-03-06'
+  text: One paper [Drift](https://arxiv.org/abs/2502.14289) is accepted at _[Bi-Align Workshop](https://bialign-workshop.github.io/#/) @ ICLR 2025_
+
+- date: '2025-03-01'
+  text: I joined the Department of Artificial Intelligence and Computer Science & Engineering in Sogang University as an Assistant Professor.
+
+- date: '2025-01-29'
+  text: Invited talk Safe and trustworthy AI at Google Research Australia in Sydney.
+
+- date: '2025-01-22'
+  text: One paper [GUARD](https://arxiv.org/abs/2410.06716) is accepted at ICLR 2025, and two papers [AdvisorQA](https://arxiv.org/abs/2404.11826) & [MAQA](https://www.arxiv.org/abs/2408.06816) are accepted at NAACL 2025.
+
+- date: '2024-11-15'
+  text: Attended [Bay Area Safety Alignment Workshop](https://www.alignment-workshop.com/bay-area-2024) and [Frontier AI Safety Commitment Conference](https://www.aisi.gov.uk/work/conference-on-frontier-ai-safety-frameworks), which are invite-only.
+
+- date: '2024-10-09'
+  text: Participated in [CoLM 2024](https://colmweb.org/index.html) as a panelist at [the Multilinguality and LLMs](https://colmweb.org/SpecialSessions.html) special session.
+
+- date: '2024-09-26'
+  text: '[BLEnD](https://arxiv.org/abs/2406.09948) paper was accepted at NeurIPS D&B 2024.'
+
+- date: '2024-07-20'
+  text: I'll serve as [the Diversity and Inclusion Chair at ACL 2025](https://2025.aclweb.org/organization/).
+
+- date: '2024-05-15'
+  text: 'Five (Main: [SWEET](https://arxiv.org/abs/2305.15060), [APRICOT](https://arxiv.org/abs/2403.05973), Findings: [KorNAT](https://arxiv.org/abs/2402.13605), [TRAP](https://arxiv.org/abs/2402.12991), [TimeChara](https://arxiv.org/abs/2405.18027)) papers were accepted at ACL 2024.'
+
+- date: '2024-03-15'
+  text: '[LifeTox](https://arxiv.org/abs/2311.09585) was accepted at NAACL 2024.'
+
+- date: '2024-01-15'
+  text: '[Prometheus](https://arxiv.org/abs/2310.08491) was accepted at ICLR 2024.'
+
+- date: '2024-01-15'
+  text: '[KoBBQ](https://arxiv.org/abs/2307.16778) was accepted at Transactions of the Association for Computational Linguistics(TACL).'
+
+- date: '2023-09-23'
+  text: '[ProPILE](https://arxiv.org/abs/2307.01881) was accepted at NeurIPS 2023 as spotlight, and [Prometheus](https://arxiv.org/abs/2310.08491) at Instruction Workshop @ NeurIPS 2023'
+
+- date: '2023-08-24'
+  text: '[HyperCLOVA X](https://arxiv.org/abs/2404.01954) and [CLOVA X](https://clova-x.naver.com) are released, which are a Korean LLM and a chat-based service from NAVER respectively. I gave a short talk at [DAN2023](https://campaign.naver.com/dan23_en/)!'
+
+- date: '2023-05-08'
+  text: Five papers ([SQuARe](https://arxiv.org/abs/2305.17696), [KoSBi](https://arxiv.org/abs/2305.17701), [Bayesian Red Teaming](https://arxiv.org/abs/2305.17444), [Critic-Guided Decoding](https://arxiv.org/abs/2212.10938), [ClaimDiff](https://arxiv.org/abs/2205.12221)) are accepted at ACL 2023!
+
+- date: '2023-03-27'
+  text: I'm serving as a committee member of [the 2nd Forum on Artificial Intelligence Ethics and Policy, organized by the Ministry of Science and ICT, South Korea](https://www.msit.go.kr/bbs/view.do;jsessionid=1f3sWSysrs0cljpOpBZI-tbsVAljHfxSQjEQVBck.AP_msit_1?sCode=user&mPid=238&mId=113&bbsSeqNo=94&nttSeqNo=3182917).
+
+- date: '2022-04-08'
+  text: Our paper Why Knowledge Distillation Amplifies Gender Bias and How to Mitigate - from the Perspective of DistilBERT has been accepted to GeBNLP workshop at NAACL, 2022
+
+- date: '2022-04-07'
+  text: Our paper Masked Summarization to Generate Factually Inconsistent Summaries for Improved Factual Consistency Checking has been accepted to Findings of NAACL 2022!
+
+- date: '2022-03-19'
+  text: We will organize a [ACM FAccT'22](https://facctconference.org) CRAFT (workshop) on [HyperscaleFAccT](https://naver-career.gitbook.io/en/teams/clova-cic/events/hyperscalefacct-facct-2022) in Seoul, South Korea.
+
+- date: '2022-02-26'
+  text: Our paper "Plug-and-Play Adaptation for Continuously-updated QA" has been accepted to Findings of ACL 2022!
+
+- date: '2021-11-01'
+  text: 'Our paper "TaleBrush: Sketching Stories with Generative Pretrained Language Models" has been accepted to CHI 2022!'
+
+- date: '2021-08-12'
+  text: 'Our work "SUMBT+LaRL: Effective Multi-domain End-to-end Neural Task-oriented Dialog System" has been accepted to publish in IEEE Access!'
+
+- date: '2021-08-12'
+  text: Our work "Reasoning Visual Dialog with Sparse Graph Learning and Knowledge Transfer" has been accepted to Findings of EMNLP 2021!

@@ -1,0 +1,24 @@
+# group은 소제목, items는 그 아래 bullet입니다. 마크다운 링크를 쓸 수 있습니다.
+- group: Organizer
+  items:
+    - "[Diversity and Inclusion Chair](https://2025.aclweb.org/organization/), ACL 2025"
+    - "[MELT Workshop](https://melt-workshop.github.io) @ COLM 2025"
+    - "[HyperscaleFAccT](https://naver-career.gitbook.io/en/teams/clova-cic/events/hyperscalefacct-facct-2022), [CRAFT @ FAccT 2022](https://facctconference.org/2022/acceptedcraft.html#fair)"
+- group: Area chair
+  items:
+    - "Senior Area Chair: AACL 2026"
+    - "Action Editor: ARR (2024-2026)"
+    - "Area Chair: NeurIPS (2023-2026), ICLR (2026-2027), ICML (2026-2027), CoLM (2024-2025)"
+- group: Reviewer
+  items:
+    - "Conferences: ARR, ACL, EMNLP, COLING, NeurIPS, ICLR, WWW"
+    - "Journals: TMLR, Speech Communication, IEEE Transactions on Neural Networks and Learning Systems, Neural Processing Letters"
+- group: Panels and Committees
+  items:
+    - "Panelist, WiML @ ICML 2026"
+    - "Panelist, Multilinguality and LLMs @ COLM 2024"
+    - "AI Government Technical Advisory Committee, South Korea (행정안전부 인공지능정부 기술자문단), 2026-2028"
+    - "2nd Forum on AI Ethics and Policy, Ministry of Science and ICT (과기정통부 AI윤리포럼 기술분과 위원), 2023-2024"
+#- group: Interns mentored at NAVER
+#  items:
+#    - "[Dongkwan Kim](https://dongkwan-kim.github.io/#education), [Yongjin Yang](https://scholar.google.com/citations?user=qGVZm3sAAAAJ), [Haneul Yoo](https://haneul-yoo.github.io), [Minbeom Kim](https://minbeomkim.github.io), [Jiho Jin](https://jinjh0123.github.io), [Jiseon Kim](https://hikoseon12.github.io), Nayeon Lee, [Seokhee Hong](https://hongcheki.github.io), [Hwanhee Lee](https://hwanheelee1993.github.io)"
