@@ -13,10 +13,12 @@
   items:
     - "Conferences: ARR, ACL, EMNLP, COLING, NeurIPS, ICLR, WWW"
     - "Journals: TMLR, Speech Communication, IEEE Transactions on Neural Networks and Learning Systems, Neural Processing Letters"
-- group: Panels and Committees
+- group: Panels
   items:
     - "Panelist, WiML @ ICML 2026"
     - "Panelist, Multilinguality and LLMs @ COLM 2024"
+- group: Committees
+  items:
     - "AI Government Technical Advisory Committee, South Korea (행정안전부 인공지능정부 기술자문단), 2026-2028"
     - "2nd Forum on AI Ethics and Policy, Ministry of Science and ICT (과기정통부 AI윤리포럼 기술분과 위원), 2023-2024"
 #- group: Interns mentored at NAVER
